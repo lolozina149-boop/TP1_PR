@@ -1,0 +1,9 @@
+ID_Echantillon,Station,Espece,Hauteur_m,Biomasse_kg,Humidite_Sol_pct,Ratio_Biomasse_Hauteur
+EO1,Nord,Pinus halepensis,8.5,120.5,32.1,14.18
+EO2,Nord,Quercus ilex,4.2,45.0,30.5,10.71
+EO3,Sud,Pinus halepensis,6.1,82.3,18.4,13.49
+EO4,Sud,Cedrus atlantica,14.3,310.0,40.2,21.68
+EO5,Est,Quercus ilex,8.857142857142856,52.4,28.9,5.92
+EO6,Est,Cedrus atlantica,15.8,340.2,42.1,21.53
+EO7,Nord,Pinus halepensis,9.2,135.0,33.8,14.67
+EO8,Sud,Quercus ilex,3.9,41.8,19.5,10.72
